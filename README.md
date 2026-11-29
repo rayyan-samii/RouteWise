@@ -1,2 +1,2 @@
 # RouteWise
-A C++-based Delivery Management System implementing Data Structures and Algorithms for parcel tracking, priority-based deliveries, and route optimization.
+RouteWise Delivery System is a C++ console-based application designed to manage parcel deliveries efficiently. It uses various Data Structures and Algorithms, including Linked Lists, Stacks, Queues, Priority Queues (Heaps), Hash Tables, Binary Search Trees (BST), AVL Trees, and Graphs. The system supports customer and parcel registration, parcel tracking, delivery request management, undo operations, shortest route calculation, network traversal (BFS & DFS), and Minimum Spanning Tree (MST) generation.
